@@ -1,0 +1,54 @@
+{
+  "_comment": "通用高阶咨询 VI 配置（深墨绿+草绿+浅嫩绿+纯黑+中性灰语义色盘）。可按项目/客户自由替换。",
+  "slide": {
+    "width_in": 13.333,
+    "height_in": 7.5,
+    "margin_left_in": 0.55,
+    "margin_right_in": 0.55,
+    "header_top_in": 0.42,
+    "content_top_in": 1.4,
+    "content_bottom_in": 6.85,
+    "footer_top_in": 7.05
+  },
+  "fonts": {
+    "primary": "Microsoft YaHei",
+    "fallback_latin": "Microsoft YaHei"
+  },
+  "font_sizes_pt": {
+    "tracker_nav": 9,
+    "action_title": 19,
+    "sub_action_title": 11.5,
+    "section_banner": 12.5,
+    "card_header": 11,
+    "body": 9.5,
+    "body_compact": 8.5,
+    "table_header": 9.5,
+    "table_cell": 9,
+    "quote_italic": 9,
+    "caption_source": 8,
+    "kpi_big": 22
+  },
+  "colors": {
+    "primary": "#145A32",
+    "accent": "#76B900",
+    "olive": "#5A7D2A",
+    "mint_bg": "#E2F0D9",
+    "mint_soft": "#F1F8EC",
+    "tint_subtle": "#F7FAF5",
+    "sky_soft": "#D6F0FA",
+    "black_banner": "#111111",
+    "dark_text": "#1F2937",
+    "muted_text": "#6B7280",
+    "light_bg": "#F3F4F6",
+    "card_bg": "#FFFFFF",
+    "border": "#D1D5DB",
+    "green_border": "#A9D18E",
+    "chart_series": ["#145A32", "#76B900", "#A9D18E", "#D9EAD3", "#9CA3AF"]
+  },
+  "layout_budget": {
+    "white_space_min_pct": 80,
+    "heavy_color_max_pct": 10,
+    "divider_line_pt": 0.5,
+    "accent_bar_pt": 2.5
+  }
+}
